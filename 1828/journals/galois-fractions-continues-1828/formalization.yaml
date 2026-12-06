@@ -1,0 +1,67 @@
+version: "v0.4"
+project:
+  name: "galois-fractions-continues-1828"
+  description: "Lean 4 (v4.36.0) formalization of D\u00e9monstration d'un th\u00e9or\u00e8me sur les fractions continues p\u00e9riodiques"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "D\u00e9monstration d'un th\u00e9or\u00e8me sur les fractions continues p\u00e9riodiques"
+    authors:
+      - "\u00c9variste Galois"
+    id: "galois-fractions-continues-1828"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1828
+    url: "https://www.numdam.org/item/AMPA_1828-1829__19__294_0/"
+    source_category: "journals"
+    venue: "Annales de Mathematiques pures et appliquees, tome 19 (1828-1829), p. 294-301"
+    note: "Public domain in the United States: first published 1828, before 1931 (US copyright term expired)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.galois_fractions_continues_1828.galois_theorem"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.galois_theorem_unit_interval"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.galois_theorem_neg_unit_interval"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.galois_reduced_bounds"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.galois_preperiod_elimination"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.galois_converse_reduced_quadratic"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.symmetric_period_quadratic"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.symmetric_quadratic_periodic_symmetric"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.galois_example_transformed"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.galois_fractions_continues_1828.galois_example_roots"
+      file: "Papers/galois_fractions_continues_1828/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
