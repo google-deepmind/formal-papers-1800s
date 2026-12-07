@@ -1,5 +1,7 @@
 # Démonstration d'un théorème sur les fractions continues périodiques
 
+> This formalization is of the published version of the paper — see [`formalization.yaml`](formalization.yaml) for details. The author(s) may have revised or updated the work since then, e.g. in a subsequent revision or extended publication. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 (`v4.36.0`) formalization of Évariste Galois, *Démonstration d'un théorème sur les fractions continues périodiques*, *Annales de Mathématiques pures et appliquées* 19 (1828–1829), 294–301 (*Œuvres mathématiques*, Gauthier-Villars, 1897, pp. 1–8; Public Domain).
 
 ## Source & Attribution
