@@ -1,0 +1,81 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+
+version: "v0.4"
+
+project:
+  name: "andre-ballot"
+  description: "André’s two-way transposition of unfavorable ballot orders and the resulting counts."
+  authors:
+    - "Yuanhongde Wang"
+  license: "Apache-2.0"
+
+sources:
+  - title: "Solution directe du problème résolu par M. Bertrand"
+    authors:
+      - "Désiré André"
+    id: "andre-ballot"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1887
+    url: "https://webspace.ship.edu/msrenault/ballotproblem/French%20Andre.pdf"
+    source_category: "journals"
+    venue: "Comptes rendus hebdomadaires des séances de l’Académie des sciences 105, 436–437"
+    note: "Original French note of 1887, in the public domain. No scan redistributed."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.andre_ballot.first_loss"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.shortest_positive_suffix"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.suffixStart_append"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.transposition_spec"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.transposition_symm_apply"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.unfavorable_count"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.combined_count"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.unfavorable_factorial"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.favorable_factorial"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.ballot_probability"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.andre_ballot.printed_example"
+      file: "Papers/andre_ballot/Main.lean"
+      sorry_count: 0
+
+review:
+  status: "agent-reviewed"
