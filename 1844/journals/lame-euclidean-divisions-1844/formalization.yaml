@@ -1,0 +1,55 @@
+version: "v0.4"
+
+project:
+  name: "lame-euclidean-divisions"
+  description: "Lamé's strict decimal bound on Euclidean divisions, Fibonacci decimal blocks, and the extremal remainder trace."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Note sur la limite du nombre des divisions dans la recherche du plus grand commun diviseur entre deux nombres entiers"
+    authors: ["Gabriel Lamé"]
+    id: "lame-euclidean-divisions-1844"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1844
+    url: "https://archive.org/details/comptesrendusheb19acad/page/n882"
+    source_category: "journals"
+    venue: "Comptes rendus hebdomadaires des séances de l'Académie des sciences 19, 867–870 (28 October 1844)"
+    language: "fr"
+    note: "The original 1844 volume is marked public domain by Wikimedia Commons. The scans are not included."
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Max)"]
+
+status:
+  scope: "Original positive-remainder count with a strict decimal bound; consecutive Fibonacci trace and extremal bounds, four-or-five terms per decimal length, and the complete 1597/987 example."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.lame_euclidean_divisions.consecutive_trace"
+      file: "Papers/lame_euclidean_divisions/Remainders.lean"
+      sorry_count: 0
+    - declaration: "Papers.lame_euclidean_divisions.rank_bound"
+      file: "Papers/lame_euclidean_divisions/Remainders.lean"
+      sorry_count: 0
+    - declaration: "Papers.lame_euclidean_divisions.four_or_five"
+      file: "Papers/lame_euclidean_divisions/Decimal.lean"
+      sorry_count: 0
+    - declaration: "Papers.lame_euclidean_divisions.lame_decimal_bound"
+      file: "Papers/lame_euclidean_divisions/Decimal.lean"
+      sorry_count: 0
+    - declaration: "Papers.lame_euclidean_divisions.printed_example"
+      file: "Papers/lame_euclidean_divisions/Decimal.lean"
+      sorry_count: 0
+
+review:
+  status: "unchecked"
