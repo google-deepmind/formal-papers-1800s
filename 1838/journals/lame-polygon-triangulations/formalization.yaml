@@ -1,0 +1,41 @@
+version: "v0.4"
+
+project:
+  name: "Papers.lame_polygon_triangulations"
+  description: "Lamé’s marked-diagonal and boundary-edge counts for triangulations of a labelled convex polygon."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Extrait d'une lettre de M. Lamé à M. Liouville sur cette question : Un polygone convexe étant donné, de combien de manières peut-on le partager en triangles au moyen de diagonales ?"
+    authors: ["Gabriel Lamé"]
+    id: "https://numdam.org/item/JMPA_1838_1_3__505_0/"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1838
+    url: "https://numdam.org/item/JMPA_1838_1_3__505_0/"
+    source_category: "journals"
+    language: "fr"
+
+related_formalizations:
+  - id: "https://github.com/TauCetiProject/TauCeti/blob/8da081f38942c3b2b4930ac863f772106d6ef9d8/TauCeti/Combinatorics/Enumerative/Catalan/Triangulation.lean"
+    relationship: "other"
+  - id: "https://github.com/google-deepmind/formal-papers/blob/v4.37.0/PaperLib/Combinatorics/Polytope/PolygonTriangulation/Basic.lean"
+    relationship: "other"
+  - id: "https://github.com/leanprover-community/mathlib4/blob/b19a33db3379b26e9dd8e640ee93c4f0548fca0a/Mathlib/Combinatorics/Enumerative/Catalan/Basic.lean"
+    relationship: "other"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Max)"]
+
+status:
+  scope: "The three numbered formulae: the root edge/apex recurrence, the double count of incident diagonals via an explicit cut-and-glue equivalence, and the successive-count ratio."
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "unchecked"
