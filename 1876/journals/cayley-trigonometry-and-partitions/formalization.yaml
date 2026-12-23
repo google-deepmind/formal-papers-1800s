@@ -1,0 +1,54 @@
+version: "v0.4"
+
+project:
+  name: "cayley-trigonometry-and-partitions"
+  description: "Cayley's vanishing trigonometric determinant and recurrence for ordered partitions with no singleton part."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Theorems in Trigonometry and on Partitions"
+    authors: ["Arthur Cayley"]
+    id: "cayley-trigonometry-and-partitions-1876"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1876
+    url: "https://rcin.org.pl/dlibra/publication/168890/edition/142974"
+    source_category: "journals"
+    venue: "Messenger of Mathematics 5, pp. 164 and 188"
+    language: "en"
+    note: "Reprinted as collected paper 634, vol. X (1896), p. 16. The digitizing library identifies the source as public domain."
+
+related_formalizations:
+  - id: "https://github.com/google-deepmind/formal-papers/blob/v4.37.0/PaperLib/Combinatorics/Enumerative/CompositionWithoutOne.lean"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Max)"]
+
+status:
+  scope: "Both statements on collected p. 16, including every displayed count and the set of all eight printed compositions."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.cayley_trigonometry_and_partitions.trigonometric_determinant"
+      file: "Papers/cayley_trigonometry_and_partitions/Trigonometry.lean"
+      sorry_count: 0
+    - declaration: "Papers.cayley_trigonometry_and_partitions.partition_recurrence"
+      file: "Papers/cayley_trigonometry_and_partitions/Partitions.lean"
+      sorry_count: 0
+    - declaration: "Papers.cayley_trigonometry_and_partitions.printed_sequence"
+      file: "Papers/cayley_trigonometry_and_partitions/Partitions.lean"
+      sorry_count: 0
+    - declaration: "Papers.cayley_trigonometry_and_partitions.printed_seven"
+      file: "Papers/cayley_trigonometry_and_partitions/Partitions.lean"
+      sorry_count: 0
+
+review:
+  status: "unchecked"
