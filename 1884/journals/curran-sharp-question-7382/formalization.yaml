@@ -1,0 +1,33 @@
+version: "v0.4"
+
+project:
+  name: "Papers.curran_sharp_question_7382"
+  description: "The number of gaps below the product of two coprime positive integers via Curran Sharp's finite generating polynomial."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Question 7382 and its solution"
+    authors: ["James Joseph Sylvester", "W. J. Curran Sharp"]
+    id: "https://archive.org/details/mathematicalque05unkngoog/page/n150/mode/1up"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1884
+    url: "https://archive.org/details/mathematicalque05unkngoog/page/n150/mode/1up"
+    source_category: "journals"
+    language: "en"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Ultra)"]
+
+status:
+  scope: "The complete item 7382 in the 1884 edition: Sylvester's question and nine-gap example, and Curran Sharp's generating-polynomial solution, including the multiplicity of the middle term and the two endpoints."
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "unchecked"
