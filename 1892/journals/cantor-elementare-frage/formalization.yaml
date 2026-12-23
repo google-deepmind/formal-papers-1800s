@@ -1,0 +1,54 @@
+version: "v0.4"
+
+project:
+  name: "cantor-elementare-frage"
+  description: "Cantor’s two-symbol diagonal witness, characteristic singleton functions, and strict growth of cardinality."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Ueber eine elementare Frage der Mannigfaltigkeitslehre"
+    authors: ["Georg Cantor"]
+    id: "cantor-elementare-frage-1892"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1892
+    url: "https://gdz.sub.uni-goettingen.de/download/pdf/PPN37721857X_0001/PPN37721857X_0001.pdf#page=84"
+    source_category: "journals"
+    venue: "Jahresbericht der Deutschen Mathematiker-Vereinigung 1 (1890–91), pp. 75–78"
+    language: "de"
+    note: "Presented at Halle in 1891. This entry dates the Berlin printing (Georg Reimer, 1892)."
+
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4/blob/b19a33db3379b26e9dd8e640ee93c4f0548fca0a/Mathlib/Logic/Function/Basic.lean"
+    relationship: "builds-on"
+  - id: "https://github.com/leanprover-community/mathlib4/blob/b19a33db3379b26e9dd8e640ee93c4f0548fca0a/Mathlib/SetTheory/Cardinal/Order.lean"
+    relationship: "builds-on"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Ultra)"]
+
+status:
+  scope: "The mathematical claims and examples on pp. 75–78, including the opening interval result and a universe-relative reading of the closing cardinal-order claims."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.cantor_elementare_frage.binary_sequence_omitted"
+      file: "Papers/cantor_elementare_frage/Diagonal.lean"
+      sorry_count: 0
+    - declaration: "Papers.cantor_elementare_frage.column_omitted"
+      file: "Papers/cantor_elementare_frage/Diagonal.lean"
+      sorry_count: 0
+    - declaration: "Papers.cantor_elementare_frage.binary_cardinal_gt"
+      file: "Papers/cantor_elementare_frage/Diagonal.lean"
+      sorry_count: 0
+    - declaration: "Papers.cantor_elementare_frage.least_greater_family"
+      file: "Papers/cantor_elementare_frage/Diagonal.lean"
+      sorry_count: 0
+
+review:
+  status: "unchecked"
