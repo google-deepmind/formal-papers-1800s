@@ -1,0 +1,33 @@
+version: "v0.4"
+
+project:
+  name: "Papers.prouhet_equal_power_sums"
+  description: "Equal power sums for Prouhet's arithmetic progression partition in every base."
+  authors: ["Yuanhongde Wang"]
+  license: "Apache-2.0"
+
+sources:
+  - title: "Mémoire sur quelques relations entre les puissances des nombres"
+    authors: ["Eugène Prouhet"]
+    id: "https://gallica.bnf.fr/ark:/12148/bpt6k29901/f227.item"
+    type: "article"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1851
+    url: "https://gallica.bnf.fr/ark:/12148/bpt6k29901/f227.item"
+    source_category: "journals"
+    language: "fr"
+
+automation:
+  methods:
+    - method: "autonomous"
+      models: ["OpenAI GPT-6.2 Astra (Ultra)"]
+
+status:
+  scope: "The four paragraphs of the published one-page extract: infinitely many examples, arbitrary progressions, cyclic skips, the printed three-class example, and decimal coloring."
+  sorry_count: 0
+  sorry_in_definitions: 0
+
+review:
+  status: "unchecked"
